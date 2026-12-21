@@ -35,7 +35,11 @@ def main() -> None:
         for page in read_pages(path):
             if f"{page.source}#{page.page}" in settings.pages_to_read_with_model:
                 page.text = read_page_with_model(path, page.page)
+            with open(f'temp/pages/{page.page}.txt', 'w') as fp:
+                fp.write(page.text)
             pages.append(page)
+            if page.page >= 25:
+                break
     pages = clean_pages(pages)
     print(f"1. Parsed {len(documents)} documents, {len(pages)} pages, from {settings.documents_folder}/")
 
@@ -43,6 +47,9 @@ def main() -> None:
     chunks = chunk_pages(pages)
     if not chunks:
         raise SystemExit("❌ chunk_pages returned no chunks. Check pipeline/chunk.py.")
+    for chunk in chunks:
+        with open(f'temp/chunks/{chunk.id}.txt', 'w') as fp:
+            fp.write(chunk.text)
     ids = [chunk.id for chunk in chunks]
     if len(set(ids)) != len(ids):
         raise SystemExit("❌ Two chunks have the same id. Every chunk needs its own.")
@@ -52,6 +59,10 @@ def main() -> None:
     # 3. Embed: turn each chunk into a vector.
     models.reset_usage()
     vectors = embed([chunk.text for chunk in chunks])
+    for no, vector in enumerate(vectors, 1):
+        with open(f'temp/vectors/{no}.txt', 'w') as fp:
+            vector_str = ', '.join([str(e) for e in vector])
+            fp.write(vector_str)
     print(f"3. Embedded them with {config.EMBED_MODEL} ({len(vectors[0])} numbers per chunk)")
 
     # 4. Store: replace what is in Pinecone with these chunks.
