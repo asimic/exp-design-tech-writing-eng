@@ -1,0 +1,86 @@
+"id","question","expected_answer","answer","said_covered","cited","expected_sources","retrieved","recall","precision","checks","judge","seconds","error"
+"q01","Who is this course intended for?","This course was created to support engineers in developing robust methodologies for conducting studies and documenting their results.","Based on the provided text, the course is intended for **engineers** (or students training to be engineers).
+
+The text explicitly mentions this audience in several places:
+*   **Title:** The title of the material is ""*Experimental Design and Technical Writing for **Engineers**.*""
+*   **Content Context:** The text discusses specific engineering tasks, such as writing ""standard operating procedures,"" ""Six Sigma reports,"" and ""bids for contract"" for engineering projects.
+*   **Professional Application:** The conclusion states that ""Every **engineer** will be called to express various forms of information in a written document"" and that the skills learned will support ""**engineers** both through their **academic careers** and each step along their chosen **career path**.""","True","","experimental-design-and-technical-writing-for-engineers.pdf#3","experimental-design-and-technical-writing-for-engineers.pdf#21; experimental-design-and-technical-writing-for-engineers.pdf#19; experimental-design-and-technical-writing-for-engineers.pdf#20; experimental-design-and-technical-writing-for-engineers.pdf#25","","","phrase_match=fail","","3.3",""
+"q02","What is the goal of technical writing?","In technical writing, the goal is to present information without bias, subjective viewpoints or embellishment of any kind","Based on the text provided, the goal of technical writing is to **present information without bias, subjective viewpoints, or embellishment.**
+
+More specifically, the text highlights the following objectives:
+
+*   **Clarity:** The ""premier goal"" is to ensure that the recipient understands the document.
+*   **Effective Communication:** To convey information in a way that others understand the expressed content, matching the specific tone and format to the intended audience.
+*   **Purpose-Driven Results:** Depending on the document type, the goal varies:
+    *   **Standard Operating Procedures:** To ensure the recipient executes steps correctly to produce a desired result.
+    *   **Six Sigma Reports:** To document process improvements and provide quantitative explanations to stakeholders.
+    *   **Bids for Contracts:** To provide evidence of capability and competitive pricing to secure a project.","True","","experimental-design-and-technical-writing-for-engineers.pdf#7","experimental-design-and-technical-writing-for-engineers.pdf#19; experimental-design-and-technical-writing-for-engineers.pdf#20; experimental-design-and-technical-writing-for-engineers.pdf#7; experimental-design-and-technical-writing-for-engineers.pdf#9","","","phrase_match=fail","","1.8",""
+"q03","What are the three Cs of technical writing?","The three C's of technical writing 'Clear, Concise, Correct'","Based on the text provided, the ""three Cs"" of technical writing are not explicitly listed as a single definition. However, page 14 states that engineers aim to craft documents that are **""clear, concise, and correct.""**","True","","experimental-design-and-technical-writing-for-engineers.pdf#8","experimental-design-and-technical-writing-for-engineers.pdf#12; experimental-design-and-technical-writing-for-engineers.pdf#14; experimental-design-and-technical-writing-for-engineers.pdf#18; experimental-design-and-technical-writing-for-engineers.pdf#20","","","phrase_match=fail","","4.3",""
+"q04","What is the most important factor in technical writing?","Clarity is the most important element of technical writing","According to the text, **clarity** is the most important element of technical writing. The document states that the ""premier goal of technical communication is to ensure that the recipient understands your document.""","True","","experimental-design-and-technical-writing-for-engineers.pdf#9","experimental-design-and-technical-writing-for-engineers.pdf#9; experimental-design-and-technical-writing-for-engineers.pdf#13; experimental-design-and-technical-writing-for-engineers.pdf#14; experimental-design-and-technical-writing-for-engineers.pdf#15","","","phrase_match=pass","","1.1",""
+"q05","Is more always better?","In technical writing, sometimes more"" is simply too much.""","Based on the text provided, the answer is **no**.
+
+In technical writing, ""more"" is often considered ""too much."" The text makes several points to support this:
+
+*   **Conciseness:** Technical writing should eliminate unnecessary words that make writing vague, unclear, or distracting.
+*   **Efficiency:** The text notes that adding unnecessary words ""simply takes up space in the document"" without changing the meaning.
+*   **Clarity:** Using ""superfluous language"" can detract from the main idea. Instead, engineers should strive for writing that conveys information clearly and correctly using the fewest words possible (e.g., using ""indicates"" instead of ""is indicative of"").","True","","experimental-design-and-technical-writing-for-engineers.pdf#10","experimental-design-and-technical-writing-for-engineers.pdf#10; experimental-design-and-technical-writing-for-engineers.pdf#11; experimental-design-and-technical-writing-for-engineers.pdf#12; experimental-design-and-technical-writing-for-engineers.pdf#13","","","phrase_match=fail","","2.2",""
+"q06","What are the two aspects of correctness in technical writing?","Correctness in technical writing can refer to multiple qualities of the document, including technical correctness and grammatical correctness.","According to the text on page 12, the two aspects of correctness in technical writing are:
+
+1.  **Technical correctness:** This means the document is free from errors in the material being presented (such as calculations, graphical presentations, analytical tools, context, methodologies, and logical conclusions).
+2.  **Grammatical correctness:** This involves using proper word selection, punctuation, and grammatical conventions to ensure the meaning is not changed and to prevent the reader from doubting the material.","True","","experimental-design-and-technical-writing-for-engineers.pdf#12","experimental-design-and-technical-writing-for-engineers.pdf#10; experimental-design-and-technical-writing-for-engineers.pdf#11; experimental-design-and-technical-writing-for-engineers.pdf#12; experimental-design-and-technical-writing-for-engineers.pdf#14","","","phrase_match=fail","","1.2",""
+"q07","What is the most important thing to remember when using abbreviations?","It is important that all abbreviations are properly defined prior to their ongoing use within the document.","According to the text, the most important thing to remember when using abbreviations is that **they must be properly defined before being used throughout the document.**
+
+Specific guidelines provided include:
+*   **The Method of Definition:** Write out the full term first, followed by the abbreviation in parentheses—for example, ""carbon dioxide (CO2).""
+*   **When to Use Them:** It is helpful to use abbreviations for items that appear more than three times within a single document.
+*   **Exceptions:** Some abbreviations (like CO2) may be assumed to be common knowledge and do not need to be written out first. When in doubt, it is best to provide the full form first.","True","","experimental-design-and-technical-writing-for-engineers.pdf#12","experimental-design-and-technical-writing-for-engineers.pdf#9; experimental-design-and-technical-writing-for-engineers.pdf#13; experimental-design-and-technical-writing-for-engineers.pdf#12; experimental-design-and-technical-writing-for-engineers.pdf#14","","","phrase_match=fail","","1.9",""
+"q08","What are some examples of numerals?","This includes dates, measurements, statistics, and other quantifiable data.","Based on the text provided, here are the examples of **numerals** used:
+
+*   **Page 20/3/4/7:** (These are page numbers)
+*   **0.1:** (A section number)
+*   **1.1:** (A section number)
+*   **250,000:** (A quantity of people mentioned in the comparison of narrative vs. academic voice)
+*   **80%:** (A percentage used when discussing non-verbal communication)","True","","experimental-design-and-technical-writing-for-engineers.pdf#13","experimental-design-and-technical-writing-for-engineers.pdf#20; experimental-design-and-technical-writing-for-engineers.pdf#3; experimental-design-and-technical-writing-for-engineers.pdf#4; experimental-design-and-technical-writing-for-engineers.pdf#7","","","phrase_match=fail","","1.4",""
+"q09","List helpful verbs used in technical writing.","Instigate, Frame, Argue, Enact, Suggest, Constrain, Grapple, Enable, Operate, Instill, Predict, Categorize, Discuss, Explain, Provide, Correlate, Facilitate, Revolve","Based on the text provided, the helpful verbs used in technical writing are listed below:
+
+*   Argue
+*   Categorize
+*   Discuss
+*   Enable
+*   Enact
+*   Explain
+*   Facilitate
+*   Frame
+*   Grapple
+*   Instigate
+*   Instill
+*   Operate
+*   Predict
+*   Provide
+*   Revolve
+*   Suggest
+*   Constrain","True","","experimental-design-and-technical-writing-for-engineers.pdf#14","experimental-design-and-technical-writing-for-engineers.pdf#15; experimental-design-and-technical-writing-for-engineers.pdf#25; experimental-design-and-technical-writing-for-engineers.pdf#11; experimental-design-and-technical-writing-for-engineers.pdf#14","","","phrase_match=fail","","4.6",""
+"q10","Is formatting easy?","Formatting can take a substantial amount of time and should not be completed as an afterthought","Based on the text provided from ""Experimental Design and Technical Writing for Engineers,"" the answer is **no, formatting is not described as ""easy.""**
+
+In fact, the text implies that it is a significant task that requires careful attention and time. Here are the specific points from the document that support this:
+
+*   **It is time-consuming:** The text states, *""Formatting can take a substantial amount of time and should not be completed as an afterthought.""*
+*   **It requires attention to detail:** The author provides an extensive checklist of things to evaluate, including font size, face, color, spacing, justification, positioning, headings, page numbers, tables of contents, headers, footers, and the placement of tables and figures.
+*   **It requires strategic planning:** You must consider the mode of transmission (printed vs. digital), the device being used (PC, tablet, or cell phone), and accessibility needs (color-blindness or visual impairments).
+*   **It has a specific goal:** The text notes that formatting should be done with the goal of *""assisting the recipient in having the highest quality experience when reading the document.""*","True","","experimental-design-and-technical-writing-for-engineers.pdf#24","experimental-design-and-technical-writing-for-engineers.pdf#21; experimental-design-and-technical-writing-for-engineers.pdf#24; experimental-design-and-technical-writing-for-engineers.pdf#3; experimental-design-and-technical-writing-for-engineers.pdf#10","","","phrase_match=pass","","5.3",""
+"q11","What does CO3 stand for?","The documents do not say.","Based on the text provided, **there is no mention of what ""CO3"" stands for.**
+
+The document covers topics such as narrative vs. academic voice, conciseness, helpful verbs, and the writing process, but it does not contain the term or acronym ""CO3.""","True","","","experimental-design-and-technical-writing-for-engineers.pdf#7; experimental-design-and-technical-writing-for-engineers.pdf#10; experimental-design-and-technical-writing-for-engineers.pdf#14; experimental-design-and-technical-writing-for-engineers.pdf#19","","","phrase_match=fail","","1.4",""
+"q12","During which years did NASA work on the International Space Station project?","The documents do not say.","Based on the text provided, there is no mention of the specific years during which NASA worked on the International Space Station project.
+
+The text uses the International Space Station as an example to demonstrate how to avoid **""Noun Strings,""** comparing a confusing sentence containing nine consecutive nouns to a clearer sentence that focuses on the action.","True","","","experimental-design-and-technical-writing-for-engineers.pdf#9; experimental-design-and-technical-writing-for-engineers.pdf#15; experimental-design-and-technical-writing-for-engineers.pdf#4; experimental-design-and-technical-writing-for-engineers.pdf#5","","","phrase_match=fail","","1.4",""
+"q13","How can LibreOffice Writer be used to identify and correct grammatical and spelling errors on Ubuntu?","The documents do not say.","Based on the provided text, the document does not specifically mention **LibreOffice Writer** or how to use it on **Ubuntu**.
+
+However, the text does provide general information regarding software and error correction:
+
+*   **Software Capabilities:** The text states that ""most word processing software (like Microsoft Word or Google Docs)"" can catch **grammatical and spelling errors**.
+*   **Limitations of Software:** The text warns that software **cannot** tell you if a procedure is incorrect or if your analysis is illogical. It notes that proofreading is required to ensure work is not just free of errors, but also ""clear, concise and correct.""
+*   **Self-Proofing Alternatives:** Since software has limits, the text suggests manual methods for self-proofing:
+    *   **Reading out loud** to find confusing concepts or lack of flow.
+    *   **Printing the work** and using a ruler to review one line at a time to prevent skimming.
+*   **The Role of a Neutral Party:** The text emphasizes that because authors are biased toward their own work, a ""neutral party"" (an external reviewer) should be used to identify errors in tone or logic that software might miss.","True","","","experimental-design-and-technical-writing-for-engineers.pdf#19; experimental-design-and-technical-writing-for-engineers.pdf#23; experimental-design-and-technical-writing-for-engineers.pdf#12; experimental-design-and-technical-writing-for-engineers.pdf#18","","","phrase_match=fail","","3.4",""
