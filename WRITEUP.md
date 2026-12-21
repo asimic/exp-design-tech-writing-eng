@@ -4,11 +4,14 @@ Fill in each section in your own words. Keep the whole write-up to about one pag
 
 ## My documents and who the assistant is for
 
-*What your documents are, how many there are, and who would ask the assistant questions about them.*
+- Based on the openly available textbook Experimental Design and Technical Writing for Engineers.
+- Currently, only the first 25 pages (Chapter 1) are being used.
+- Intended for engineering students and professionals seeking advice on experimental design and technical writing.
 
 ## Why my chunks are this size
 
-*One sentence: the chunk_size you chose in settings.toml, and why. (Milestone 1)*
+Initially, I wanted to split the document by sections (headings). However, given the provided template, I decided to use complete pages instead.
+The page with the highest character count contains approximately 3,200 characters, so I chose a chunk size of 3,500 characters.
 
 ## How it scores
 
