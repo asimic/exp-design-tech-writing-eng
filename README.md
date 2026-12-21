@@ -4,6 +4,21 @@
 
 This repository begins as the starter for Project 2 of the AI Engineer Bootcamp. The project instructions are in [project_2_instructions.md](project_2_instructions.md). This README is yours. Replace the text in *italics* as your project takes shape, then delete this paragraph.
 
+### Data Source and Attribution
+
+**Document Assistant** uses the following openly available textbook:
+- **Title**: Experimental Design and Technical Writing for Engineers
+- **Author**: Susan Ely
+- **Institution**: University of Southern Indiana
+- **Copyright year**: 2024
+- **Publisher**: University of Southern Indiana
+- **Source**: https://open.umn.edu/opentextbooks/textbooks/experimental-design-and-technical-writing-for-engineers
+- **License**: CC0 1.0 Universal (Public Domain Dedication)
+
+The textbook is dedicated to the public domain under CC0. It is used as the knowledge source for document processing, text chunking, embedding generation, vector storage, and retrieval-augmented generation (RAG).
+
+Attribution is provided as a courtesy to acknowledge the original author and source.
+
 ## Try it
 
 *Add the link to your app once it is online.*
